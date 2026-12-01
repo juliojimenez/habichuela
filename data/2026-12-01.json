@@ -9,7 +9,7 @@
   "language": "Common Lisp",
   "license": "LLGPL",
   "license_from": "file",
-  "stars": 10,
+  "stars": 11,
   "forks": 6,
   "open_issues": 3,
   "created_at": "2010-03-22T16:42:37Z",
@@ -30,5 +30,5 @@
   "ultralisp_project": null,
   "source": "github",
   "picked_at": "2026-12-01T03:59:02Z",
-  "fetched_at": "2026-12-01T03:59:04Z"
+  "fetched_at": "2026-12-01T04:40:18Z"
 }
