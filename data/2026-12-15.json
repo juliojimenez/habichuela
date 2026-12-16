@@ -9,7 +9,7 @@
   "language": "Common Lisp",
   "license": "GPL-2.0",
   "license_from": "asd",
-  "stars": 0,
+  "stars": 1,
   "forks": 0,
   "open_issues": 0,
   "created_at": "2026-07-29T23:45:24+02:00",
@@ -30,5 +30,5 @@
   "ultralisp_project": null,
   "source": "codeberg",
   "picked_at": "2026-12-15T11:24:47Z",
-  "fetched_at": "2026-12-15T14:58:44Z"
+  "fetched_at": "2026-12-16T09:12:05Z"
 }
