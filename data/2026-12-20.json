@@ -9,7 +9,7 @@
   "language": "Common Lisp",
   "license": "MIT",
   "license_from": "forge",
-  "stars": 0,
+  "stars": 1,
   "forks": 0,
   "open_issues": 0,
   "created_at": "2026-11-24T17:57:20Z",
@@ -30,5 +30,5 @@
   "ultralisp_project": null,
   "source": "quicklisp",
   "picked_at": "2026-12-20T18:18:59Z",
-  "fetched_at": "2026-12-20T23:31:00Z"
+  "fetched_at": "2026-12-21T22:04:32Z"
 }
