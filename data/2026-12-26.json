@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-26",
+  "repo": "40ants/40ants-critic",
+  "forge": "github",
+  "host": "github.com",
+  "url": "https://github.com/40ants/40ants-critic",
+  "description": "A wrapper around LISP-CRITIC which provides a better interface to analyze ASDF systems and a command-line interface.",
+  "homepage": "https://40ants.com/40ants-critic/",
+  "language": "Common Lisp",
+  "license": "MIT",
+  "license_from": "asd",
+  "stars": 11,
+  "forks": 1,
+  "open_issues": 0,
+  "created_at": "2022-02-20T09:46:42Z",
+  "pushed_at": "2026-08-22T21:48:14Z",
+  "archived": false,
+  "fork": false,
+  "mirror": false,
+  "default_branch": "master",
+  "topics": [
+    "code-quality",
+    "common-lisp"
+  ],
+  "has_readme": true,
+  "has_tests": false,
+  "has_ci": true,
+  "asd_systems": [
+    "40ants-critic"
+  ],
+  "tree_truncated": false,
+  "quicklisp_project": null,
+  "ultralisp_project": "40ants-40ants-critic",
+  "source": "github",
+  "picked_at": "2026-12-26T18:50:10Z",
+  "fetched_at": "2026-12-26T18:50:12Z"
+}
